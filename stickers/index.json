@@ -1,0 +1,387 @@
+[
+    {
+        "id":  "social_gemini",
+        "label":  "Gemini",
+        "category":  "Social \u0026 AI",
+        "color":  "#4285F4",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_gemini.svg"
+    },
+    {
+        "id":  "social_antigravity",
+        "label":  "Antigravity",
+        "category":  "Social \u0026 AI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_antigravity.svg"
+    },
+    {
+        "id":  "social_chatgpt",
+        "label":  "ChatGPT",
+        "category":  "Social \u0026 AI",
+        "color":  "#10A37F",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_chatgpt.svg"
+    },
+    {
+        "id":  "social_instagram",
+        "label":  "Instagram",
+        "category":  "Social \u0026 AI",
+        "color":  "#E1306C",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_instagram.svg"
+    },
+    {
+        "id":  "social_facebook",
+        "label":  "Facebook",
+        "category":  "Social \u0026 AI",
+        "color":  "#1877F2",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_facebook.svg"
+    },
+    {
+        "id":  "social_youtube",
+        "label":  "YouTube",
+        "category":  "Social \u0026 AI",
+        "color":  "#FF0000",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_youtube.svg"
+    },
+    {
+        "id":  "social_telegram",
+        "label":  "Telegram",
+        "category":  "Social \u0026 AI",
+        "color":  "#229ED9",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_telegram.svg"
+    },
+    {
+        "id":  "social_tiktok",
+        "label":  "TikTok",
+        "category":  "Social \u0026 AI",
+        "color":  "#FF0050",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_tiktok.svg"
+    },
+    {
+        "id":  "social_x",
+        "label":  "X / Twitter",
+        "category":  "Social \u0026 AI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_x.svg"
+    },
+    {
+        "id":  "social_whatsapp",
+        "label":  "WhatsApp",
+        "category":  "Social \u0026 AI",
+        "color":  "#25D366",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_whatsapp.svg"
+    },
+    {
+        "id":  "social_github",
+        "label":  "GitHub",
+        "category":  "Social \u0026 AI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_github.svg"
+    },
+    {
+        "id":  "social_discord",
+        "label":  "Discord",
+        "category":  "Social \u0026 AI",
+        "color":  "#5865F2",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_discord.svg"
+    },
+    {
+        "id":  "social_linkedin",
+        "label":  "LinkedIn",
+        "category":  "Social \u0026 AI",
+        "color":  "#0A66C2",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_linkedin.svg"
+    },
+    {
+        "id":  "social_spotify",
+        "label":  "Spotify",
+        "category":  "Social \u0026 AI",
+        "color":  "#1DB954",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_spotify.svg"
+    },
+    {
+        "id":  "social_snapchat",
+        "label":  "Snapchat",
+        "category":  "Social \u0026 AI",
+        "color":  "#FFFC00",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/social_snapchat.svg"
+    },
+    {
+        "id":  "ui_verified",
+        "label":  "Verified",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_verified.svg"
+    },
+    {
+        "id":  "ui_fire",
+        "label":  "Fire",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF9F0A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_fire.svg"
+    },
+    {
+        "id":  "ui_crown",
+        "label":  "Crown",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_crown.svg"
+    },
+    {
+        "id":  "ui_heart",
+        "label":  "Heart",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF2D55",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_heart.svg"
+    },
+    {
+        "id":  "ui_thumbs_up",
+        "label":  "Like",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_thumbs_up.svg"
+    },
+    {
+        "id":  "ui_sparkle_group",
+        "label":  "Sparkles",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_sparkle_group.svg"
+    },
+    {
+        "id":  "ui_rocket",
+        "label":  "Rocket",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF3B30",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_rocket.svg"
+    },
+    {
+        "id":  "ui_trophy",
+        "label":  "Trophy",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_trophy.svg"
+    },
+    {
+        "id":  "ui_gem",
+        "label":  "Diamond",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_gem.svg"
+    },
+    {
+        "id":  "ui_gift",
+        "label":  "Gift",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF2D55",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_gift.svg"
+    },
+    {
+        "id":  "ui_mic",
+        "label":  "Mic",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_mic.svg"
+    },
+    {
+        "id":  "ui_headphones",
+        "label":  "Headphones",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_headphones.svg"
+    },
+    {
+        "id":  "ui_camera",
+        "label":  "Camera",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_camera.svg"
+    },
+    {
+        "id":  "ui_clapper",
+        "label":  "Clapper",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_clapper.svg"
+    },
+    {
+        "id":  "ui_scissors",
+        "label":  "Cut",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_scissors.svg"
+    },
+    {
+        "id":  "ui_cursor",
+        "label":  "Cursor",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_cursor.svg"
+    },
+    {
+        "id":  "ui_swipe_up",
+        "label":  "Swipe Up",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_swipe_up.svg"
+    },
+    {
+        "id":  "ui_link",
+        "label":  "Link",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_link.svg"
+    },
+    {
+        "id":  "ui_pin",
+        "label":  "Pin",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF3B30",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_pin.svg"
+    },
+    {
+        "id":  "ui_target",
+        "label":  "Target",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF3B30",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_target.svg"
+    },
+    {
+        "id":  "ui_clock",
+        "label":  "Clock",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_clock.svg"
+    },
+    {
+        "id":  "ui_timer",
+        "label":  "Timer",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF9F0A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_timer.svg"
+    },
+    {
+        "id":  "ui_megaphone",
+        "label":  "Announce",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF9F0A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_megaphone.svg"
+    },
+    {
+        "id":  "ui_eye",
+        "label":  "Views",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_eye.svg"
+    },
+    {
+        "id":  "ui_lock",
+        "label":  "Lock",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_lock.svg"
+    },
+    {
+        "id":  "ui_shield",
+        "label":  "Shield",
+        "category":  "Creator \u0026 UI",
+        "color":  "#30D158",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_shield.svg"
+    },
+    {
+        "id":  "ui_wifi",
+        "label":  "WiFi",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_wifi.svg"
+    },
+    {
+        "id":  "ui_battery",
+        "label":  "Battery",
+        "category":  "Creator \u0026 UI",
+        "color":  "#30D158",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_battery.svg"
+    },
+    {
+        "id":  "ui_bookmark",
+        "label":  "Save",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_bookmark.svg"
+    },
+    {
+        "id":  "ui_share",
+        "label":  "Share",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_share.svg"
+    },
+    {
+        "id":  "ui_download",
+        "label":  "Download",
+        "category":  "Creator \u0026 UI",
+        "color":  "#30D158",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_download.svg"
+    },
+    {
+        "id":  "ui_music",
+        "label":  "Music",
+        "category":  "Creator \u0026 UI",
+        "color":  "#BF5AF2",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_music.svg"
+    },
+    {
+        "id":  "ui_rec",
+        "label":  "REC",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF3B30",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_rec.svg"
+    },
+    {
+        "id":  "ui_4k",
+        "label":  "4K",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_4k.svg"
+    },
+    {
+        "id":  "ui_pause",
+        "label":  "Pause",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFFFFF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_pause.svg"
+    },
+    {
+        "id":  "ui_warning",
+        "label":  "Alert",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_warning.svg"
+    },
+    {
+        "id":  "ui_globe",
+        "label":  "Global",
+        "category":  "Creator \u0026 UI",
+        "color":  "#00E5FF",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_globe.svg"
+    },
+    {
+        "id":  "ui_bolt_circle",
+        "label":  "Power",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FFD60A",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_bolt_circle.svg"
+    },
+    {
+        "id":  "ui_magic_wand",
+        "label":  "AI Magic",
+        "category":  "Creator \u0026 UI",
+        "color":  "#BF5AF2",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_magic_wand.svg"
+    },
+    {
+        "id":  "ui_percent_100",
+        "label":  "100%",
+        "category":  "Creator \u0026 UI",
+        "color":  "#FF3B30",
+        "url":  "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/ui_percent_100.svg"
+    }
+]

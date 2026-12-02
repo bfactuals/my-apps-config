@@ -8,6 +8,8 @@
   "latestVersionLabel": "Version 1.0",
   "updateUrl": "https://t.me/bfactuals",
   "updateNotes": "CapCraft Video Editor — Pro Studio UI, Keyframes & Audio Export",
+  "stickersIndexUrl": "https://raw.githubusercontent.com/bfactuals/my-apps-config/main/stickers/index.json",
+  "remoteSfx": [],
   "offers": [
     {
       "id": "offer_creator_pack",
