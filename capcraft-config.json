@@ -1,0 +1,29 @@
+{
+  "creatorHandle": "bfactuals",
+  "creatorBio": "Tech tips, AI tools and useful apps",
+  "instagramUrl": "https://instagram.com/bfactuals",
+  "telegramUrl": "https://t.me/bfactuals",
+  "githubUrl": "https://github.com/bfactuals",
+  "updateAvailable": false,
+  "latestVersionLabel": "Version 1.0",
+  "updateUrl": "https://t.me/bfactuals",
+  "updateNotes": "CapCraft Video Editor — Pro Studio UI, Keyframes & Audio Export",
+  "offers": [
+    {
+      "id": "offer_creator_pack",
+      "title": "Viral Reel Asset Pack",
+      "details": "Free transitions, 28 pro SFX & creator LUT guides on @bfactuals",
+      "badge": "FREE PACK",
+      "ctaLabel": "Claim",
+      "actionUrl": "https://t.me/bfactuals"
+    },
+    {
+      "id": "offer_ai_tools",
+      "title": "AI Editing Toolkit",
+      "details": "Weekly creator workflows, prompts & reel templates via Instagram",
+      "badge": "CREATOR DROP",
+      "ctaLabel": "Claim",
+      "actionUrl": "https://instagram.com/bfactuals"
+    }
+  ]
+}
